@@ -1,0 +1,9 @@
+<resources>
+    <color name="pa_green">#0A4D1A</color>
+    <color name="pa_green_dark">#063311</color>
+    <color name="pa_gold">#F5D300</color>
+    <color name="white">#FFFFFF</color>
+    <color name="bg_light">#F4F6F5</color>
+    <color name="text_dark">#1E293B</color>
+    <color name="text_muted">#64748B</color>
+</resources>

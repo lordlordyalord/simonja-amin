@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.SIMONJA" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/pa_green</item>
+        <item name="colorPrimaryDark">@color/pa_green_dark</item>
+        <item name="colorAccent">@color/pa_gold</item>
+        <item name="android:statusBarColor">@color/pa_green_dark</item>
+    </style>
+</resources>
